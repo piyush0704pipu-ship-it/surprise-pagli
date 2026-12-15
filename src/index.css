@@ -1,0 +1,288 @@
+:root {
+  --font-display: 'Tiro Bangla', 'Noto Serif Bengali', 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Hind Siliguri', 'Noto Serif Bengali', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-bengali-body: 'Noto Serif Bengali', 'Tiro Bangla', 'Bangla MN', serif;
+  --font-bengali-display: 'Tiro Bangla', 'Noto Serif Bengali', serif;
+
+  --deep-maroon: #320911;
+  --maroon-rich: #4b111d;
+  --maroon-soft: #6d2030;
+  --antique-cream: #fbf1df;
+  --old-paper-beige: #e7cea3;
+  --muted-rose-pink: #df8aa6;
+  --lotus-pink: #eca2ba;
+  --lotus-deep: #b84b71;
+  --warm-brown: #5a3622;
+  --ink-sepia: #361e12;
+  --ink-sepia-soft: #5e3c28;
+  --subdued-gold: #c99b4d;
+  --leaf-green: #75916f;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  color: var(--antique-cream);
+  background: radial-gradient(
+    ellipse at 50% 42%,
+    #4c121e 0%,
+    #360a13 54%,
+    #22050b 100%
+  );
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+}
+
+/* Subtle vintage paper/fabric grain overlay */
+.paper-grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.16;
+  background-image: radial-gradient(rgba(246, 224, 188, 0.18) 0.65px, transparent 0.65px),
+    radial-gradient(rgba(30, 8, 12, 0.24) 0.55px, transparent 0.55px);
+  background-size: 20px 20px, 14px 14px;
+  background-position: 0 0, 7px 11px;
+  mix-blend-mode: overlay;
+}
+
+@keyframes gentleLamptip {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.96;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes gentlePetalDrift {
+  0% {
+    transform: translateY(-16px) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.78;
+  }
+  84% {
+    opacity: 0.68;
+  }
+  100% {
+    transform: translateY(130px) translateX(22px) rotate(115deg);
+    opacity: 0;
+  }
+}
+
+@keyframes goldSealPulse {
+  0%,
+  100% {
+    box-shadow: 0 6px 20px rgba(24, 5, 9, 0.45), 0 0 0 0 rgba(201, 155, 77, 0.35);
+  }
+  50% {
+    box-shadow: 0 10px 28px rgba(24, 5, 9, 0.58), 0 0 0 8px rgba(201, 155, 77, 0);
+  }
+}
+
+@keyframes butterflyFlutter {
+  0%,
+  100% {
+    transform: scaleX(1) translateY(0px);
+  }
+  50% {
+    transform: scaleX(0.4) translateY(-2.5px);
+  }
+}
+
+@keyframes heartbeatSoft {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 6px rgba(184, 75, 113, 0.42));
+  }
+  45% {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 14px rgba(201, 155, 77, 0.6));
+  }
+}
+
+.cta-antique-pulse {
+  animation: goldSealPulse 3s ease-in-out infinite;
+}
+
+.heart-ending-glow {
+  animation: heartbeatSoft 2.5s ease-in-out infinite;
+}
+
+/* Bengali typography fidelity */
+.bengali-letter-text {
+  font-family: var(--font-bengali-body);
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-ligatures: normal;
+  user-select: text;
+}
+
+.bengali-display-text {
+  font-family: var(--font-bengali-display);
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-ligatures: normal;
+  user-select: text;
+}
+
+/* Accessible focus rings */
+button:focus-visible,
+[role='button']:focus-visible {
+  outline: 2px solid var(--subdued-gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-antique-pulse,
+  .heart-ending-glow {
+    animation: none !important;
+  }
+}
+
+/* Final Gift Scene: Left Parchment + Center Video + Right Parchment */
+.final-stage-section {
+  position: fixed;
+  inset: 0;
+  z-index: 32;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(14px, 2.8vw, 28px);
+  overflow: hidden;
+}
+
+.final-stage-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  z-index: 4;
+}
+
+.final-triptych-layout {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 28px);
+  width: 100%;
+  max-width: min(1240px, 96vw);
+}
+
+.final-panel-frame {
+  position: relative;
+  padding: clamp(6px, 0.9vw, 12px);
+  border-radius: 6px;
+  background: linear-gradient(155deg, #541723 0%, #310911 100%);
+  border: 1.5px solid rgba(201, 155, 77, 0.62);
+  box-shadow:
+    0 24px 56px rgba(10, 2, 4, 0.72),
+    0 0 0 1px rgba(231, 194, 120, 0.2) inset;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.final-parchment-frame {
+  flex: 0 1 auto;
+}
+
+.final-parchment-img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(21vw, 290px);
+  max-height: clamp(220px, 58vh, 500px);
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.final-video-frame {
+  flex: 0 1 auto;
+  max-width: min(520px, 42vw);
+}
+
+.final-video-el {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: clamp(260px, 64vh, 560px);
+  object-fit: contain;
+  border-radius: 3px;
+  background: #1e050a;
+}
+
+@media (max-width: 767px) {
+  .final-stage-section {
+    justify-content: flex-start;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    padding: 16px 12px 24px;
+  }
+
+  .final-stage-content {
+    margin: auto 0;
+  }
+
+  .final-triptych-layout {
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 100%;
+  }
+
+  .final-video-frame {
+    order: 1;
+    flex: 0 0 100%;
+    max-width: min(460px, 94vw);
+  }
+
+  .final-video-el {
+    max-height: 46vh;
+  }
+
+  .final-parchment-left {
+    order: 2;
+  }
+
+  .final-parchment-right {
+    order: 3;
+  }
+
+  .final-parchment-frame {
+    flex: 0 1 calc(50% - 8px);
+    max-width: calc(50% - 8px);
+  }
+
+  .final-parchment-img {
+    max-width: 100%;
+    max-height: 36vh;
+  }
+}
