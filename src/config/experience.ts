@@ -4,6 +4,7 @@
  * traditional Bengaliana colour palette, and reference asset path lives here.
  */
 
+const BASE_URL = import.meta.env.BASE_URL;
 export interface ExperiencePalette {
   deepMaroon: string;
   maroonRich: string;
@@ -256,16 +257,16 @@ export const EXPERIENCE_CONFIG: ExperienceConfig = {
   },
 
   assets: {
-    welcomeBackground: '/assets/references/02_maroon_lotus_floral_background.jpg',
-    cardCoverTexture: '/assets/references/04_maroon_lotus_card_cover_design.jpg',
-    flowerBoyCutout: '/assets/derived/flower-boy-cutout.png',
-    parchmentTexture: '/assets/references/06_antique_parchment_letter_paper.jpg',
-    parchmentExtensionTexture: '/assets/derived/parchment-extension.jpg',
-    finalArtwork: '/assets/references/05_bengali_artwork_final_scene.jpg',
-    leftParchmentPanel: '/assets/parchment-left.jpeg',
-    rightParchmentPanel: '/assets/parchment-right.jpeg',
-    finalVideo: '/videos/last-gift.mp4',
+    welcomeBackground: '${BASE_URL}assets/references/02_maroon_lotus_floral_background.jpg',
+    cardCoverTexture: '${BASE_URL}assets/references/04_maroon_lotus_card_cover_design.jpg,',
+    flowerBoyCutout: '${BASE_URL}assets/derived/flower-boy-cutout.png,',
+    parchmentTexture: '${BASE_URL}assets/references/06_antique_parchment_letter_paper.jpg',
+    parchmentExtensionTexture: '${BASE_URL}assets/derived/parchment-extension.jpg',
+    leftParchmentPanel: '${BASE_URL}assets/parchment-left.jpeg',
+    rightParchmentPanel: '${BASE_URL}assets/parchment-right.jpeg',
+    finalVideo: '${BASE_URL}videos/last-gift.mp4',
     welcomeIllustration: undefined,
+    finalArtwork: ""
   },
   envelopeOpeningHint: ""
 };
