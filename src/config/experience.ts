@@ -257,9 +257,9 @@ export const EXPERIENCE_CONFIG: ExperienceConfig = {
   },
 
   assets: {
-    welcomeBackground: '${BASE_URL}assets/references/02_maroon_lotus_floral_background.jpg',
-    cardCoverTexture: '${BASE_URL}assets/references/04_maroon_lotus_card_cover_design.jpg,',
-    flowerBoyCutout: '${BASE_URL}assets/derived/flower-boy-cutout.png,',
+    welcomeBackground: `${BASE_URL}assets/references/02_maroon_lotus_floral_background.jpg`,
+    cardCoverTexture: `${BASE_URL}assets/references/04_maroon_lotus_card_cover_design.jpg`,
+    flowerBoyCutout: `${BASE_URL}assets/derived/flower-boy-cutout.png`,
     parchmentTexture: `${BASE_URL}assets/references/06_antique_parchment_letter_paper.jpg`,
     parchmentExtensionTexture: `${BASE_URL}assets/derived/parchment-extension.jpg`,
     leftParchmentPanel: `${BASE_URL}assets/parchment-left.jpeg`,
