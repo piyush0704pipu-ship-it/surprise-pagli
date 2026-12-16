@@ -75,6 +75,10 @@ export interface ExperienceAssets {
   leftParchmentPanel: string;
   /** Right decorative vintage parchment panel (lantern top-right, pink lotus bottom-left) */
   rightParchmentPanel: string;
+  /** Left panel image on the final video page */
+  finalLeftPanel: string;
+  /** Right panel image on the final video page */
+  finalRightPanel: string;
   /** Final gift video displayed when the last gift is opened */
   finalVideo: string;
   /** Optional override for welcome ornament */
@@ -264,6 +268,8 @@ export const EXPERIENCE_CONFIG: ExperienceConfig = {
     parchmentExtensionTexture: `${BASE_URL}assets/derived/parchment-extension.jpg`,
     leftParchmentPanel: `${BASE_URL}assets/parchment-left.jpeg`,
     rightParchmentPanel: `${BASE_URL}assets/parchment-right.jpeg`,
+    finalLeftPanel: `${BASE_URL}assets/final-left-panel.jpg`,
+    finalRightPanel: `${BASE_URL}assets/final-right-panel.jpg`,
     finalVideo: `${BASE_URL}videos/last-gift.mp4`,
     welcomeIllustration: undefined,
     finalArtwork: ""

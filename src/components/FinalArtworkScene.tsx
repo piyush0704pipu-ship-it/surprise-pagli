@@ -88,7 +88,7 @@ export const FinalArtworkScene: React.FC<FinalArtworkSceneProps> = ({
         <div className="final-triptych-layout">
           <div className="final-panel-frame final-parchment-frame final-parchment-left">
             <img
-              src={config.assets.leftParchmentPanel}
+              src={config.assets.finalLeftPanel}
               alt="Vintage parchment decorative panel with lantern and pink lotus"
               className="final-parchment-img"
             />
@@ -111,7 +111,7 @@ export const FinalArtworkScene: React.FC<FinalArtworkSceneProps> = ({
 
           <div className="final-panel-frame final-parchment-frame final-parchment-right">
             <img
-              src={config.assets.rightParchmentPanel}
+              src={config.assets.finalRightPanel}
               alt="Vintage parchment decorative panel with lantern and pink lotus"
               className="final-parchment-img"
             />
